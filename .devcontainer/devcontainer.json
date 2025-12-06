@@ -1,0 +1,13 @@
+{
+  "name": "Aspire - Simple",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:latest",
+  "onCreateCommand": "dotnet new install Aspire.ProjectTemplates --force",
+  "postStartCommand": "dotnet dev-certs https --trust",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csdevkit"
+      ]
+    }
+  }
+}

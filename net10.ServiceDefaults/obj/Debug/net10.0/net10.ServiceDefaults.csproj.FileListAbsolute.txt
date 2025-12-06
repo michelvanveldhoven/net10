@@ -1,0 +1,12 @@
+/workspaces/net10/net10.ServiceDefaults/bin/Debug/net10.0/net10.ServiceDefaults.deps.json
+/workspaces/net10/net10.ServiceDefaults/bin/Debug/net10.0/net10.ServiceDefaults.dll
+/workspaces/net10/net10.ServiceDefaults/bin/Debug/net10.0/net10.ServiceDefaults.pdb
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.csproj.AssemblyReference.cache
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.AssemblyInfoInputs.cache
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.AssemblyInfo.cs
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.csproj.CoreCompileInputs.cache
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.dll
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/refint/net10.ServiceDefaults.dll
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/net10.ServiceDefaults.pdb
+/workspaces/net10/net10.ServiceDefaults/obj/Debug/net10.0/ref/net10.ServiceDefaults.dll
